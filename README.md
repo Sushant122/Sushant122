@@ -5,7 +5,7 @@ Bengaluru, India · AI/ML Engineer at BlueRose Technologies
 
 I build AI products that run in production, and I operate them every day:
 - a digital library that has turned **2,300+ scanned books into 4-language books with audio narration**
-- a video studio that has delivered **60+ AI videos at ₹0 API cost**
+- a video studio that renders **600+ AI video clips a day on an in-house RTX GPU server at ₹0 API cost**
 - a marketing platform that turns **a website URL into a full campaign in about 5 minutes**
 - a live web platform that went from **0 to 723K Google impressions and 6K+ clicks**
 
@@ -20,7 +20,7 @@ Company code is private, so each project is documented as a case study: **proble
 | | Project | What it does | Key numbers |
 |---|---|---|---|
 | 📚 | **[JinDeshna Digital Library](https://github.com/Sushant122/jindeshna-digital-library-case-study)** | Scanned books and manuscripts become searchable, translated, narrated digital books with AI Q&A | **2,300+ books** in 4 languages, ~1.85 lakh pages per language, **≈ ₹6.5 per book**, answers in 5–10 s |
-| 🎬 | **[AI Reels & Video Generation](https://github.com/Sushant122/ai-video-generation-pipeline-case-study)** | A script or brief becomes a finished video with narration, speaking presenters, captions and music, in several languages | **60+ videos**, **37 reels in 6 days**, an 8.2-min film, **₹0 per video** |
+| 🎬 | **[AI Reels & Video Generation](https://github.com/Sushant122/ai-video-generation-pipeline-case-study)** | A script or brief becomes a finished video with narration, speaking presenters, captions and music, in several languages | **600+ clips/day capacity on an RTX GPU server**, **37 reels in 6 days**, an 8.2-min film, **₹0 per video** |
 | 📈 | **[AutoMarketing AI](https://github.com/Sushant122/automarketing-ai-case-study)** | A website URL becomes research, a campaign and all its assets, published after human approval, with a performance learning loop | **Campaign in 3–5 min**, **11 integrations**, **120 automated tests** |
 | 🏠 | **[RoomNiva](https://github.com/Sushant122/roomniva-case-study)** · [roomniva.com](https://roomniva.com) · [Instagram](https://www.instagram.com/roomniva_brt/) | PG and co-living discovery platform with search, owner listings, SEO and AI-search visibility | **~7,000 listings**, **0 → 723K impressions and 6.01K clicks**, average position 9.9 |
 
