@@ -1,23 +1,45 @@
-# Sushant Kumar
+# Hi, I'm Sushant Kumar
 
-Software Engineer — OCR & Document AI · LLMs · RAG · Computer Vision
+**AI/ML Engineer: Document AI · AI Assistants & Agents · Generative Video · Full-Stack Delivery**
+Bengaluru, India · AI/ML Engineer at BlueRose Technologies
 
-I build production AI systems end to end — from historical-manuscript OCR pipelines to self-hosted LLM infrastructure to multi-agent orchestration. ~2 years building and shipping, most recently at BlueRose Technologies.
+I build AI products that run in production, and I operate them every day:
+- a digital library that has turned **2,300+ scanned books into 4-language books with audio narration**
+- a video studio that has delivered **60+ AI videos at ₹0 API cost**
+- a marketing platform that turns **a website URL into a full campaign in about 5 minutes**
+- a live web platform that went from **0 to 723K Google impressions and 6K+ clicks**
 
-## Featured work
+Each was built and run by one engineer.
 
-**[agentic-enterprise-system](https://github.com/Sushant122/agentic-enterprise-system)** — A 6-agent pipeline (Planner → Data → Research → Analysis → Verification → Report) with real tool calling, hybrid BM25+TF-IDF RAG, a standalone MCP server, bounded self-correction, human-in-the-loop checkpointing, and structured tracing. 9 passing evaluation tests.
+---
 
-**[claimiq-document-intelligence](https://github.com/Sushant122/claimiq-document-intelligence)** — OCR → table/field extraction → cross-validation → policy RAG → decision agent, for insurance claim documents. Deterministic verdicts with cited evidence; runs end-to-end with zero API keys.
+## Case studies
 
-**[sushant_ai](https://github.com/Sushant122/sushant_ai)** — Android companion apps for a historical Kannada (Halegannada) OCR pipeline: on-device ML Kit extraction and a server-backed reviewer client for a custom CRNN+CTC model (93.5% character accuracy, up from a 72.6% baseline).
+Company code is private, so each project is documented as a case study: **problem → what it does → measured results → failure handling**.
 
-## Core stack
+| | Project | What it does | Key numbers |
+|---|---|---|---|
+| 📚 | **[JinDeshna Digital Library](https://github.com/Sushant122/jindeshna-digital-library-case-study)** | Scanned books and manuscripts become searchable, translated, narrated digital books with AI Q&A | **2,300+ books** in 4 languages, ~1.85 lakh pages per language, **≈ ₹6.5 per book**, answers in 5–10 s |
+| 🎬 | **[AI Reels & Video Generation](https://github.com/Sushant122/ai-video-generation-pipeline-case-study)** | A script or brief becomes a finished video with narration, speaking presenters, captions and music, in several languages | **60+ videos**, **37 reels in 6 days**, an 8.2-min film, **₹0 per video** |
+| 📈 | **[AutoMarketing AI](https://github.com/Sushant122/automarketing-ai-case-study)** | A website URL becomes research, a campaign and all its assets, published after human approval, with a performance learning loop | **Campaign in 3–5 min**, **11 integrations**, **120 automated tests** |
+| 🏠 | **[RoomNiva](https://github.com/Sushant122/roomniva-case-study)** · [roomniva.com](https://roomniva.com) · [Instagram](https://www.instagram.com/roomniva_brt/) | PG and co-living discovery platform with search, owner listings, SEO and AI-search visibility | **~7,000 listings**, **0 → 723K impressions and 6.01K clicks**, average position 9.9 |
 
-`Python` `PyTorch` `FastAPI` `LangChain` `RAG` `MCP` `PostgreSQL` `FAISS / ChromaDB` `Docker` `CUDA`
+---
 
-OCR: `Kraken HTR` `Chandra OCR` `CRNN+CTC` · Computer Vision: `CLIP` `YOLOv8` · Self-hosted inference: `Ollama` `Qwen2.5-32B`
+## Research & proofs of concept
+These have a completed research write-up and a working demo, which I can show in an interview.
+- **Historical-script OCR (Hale Kannada, Tamil):** 93.5% character accuracy, plus a scholar review app.
+- **Multilingual knowledge assistant** over 2,000+ books and about 5,000 YouTube videos, with voice.
+- **Content collection & management:** automated extraction and de-duplication. One run removed 2,938 duplicate files (37 GB).
+- **JainDirect Vyapar:** an AI business directory with natural-language and voice search.
+- **[claimiq-document-intelligence](https://github.com/Sushant122/claimiq-document-intelligence):** insurance-claim document AI.
+
+---
+
+## Skills
+`Python` `PyTorch` `LLM applications` `AI agents` `OCR / Document AI` `Speech & video generation` `FastAPI` `SQL` `React` `Docker` `GPU workloads` `SEO & analytics`
+
+---
 
 ## Contact
-
 [LinkedIn](https://www.linkedin.com/in/sushant-kumar-2062b61a1/) · sushantmuz2001@gmail.com
