@@ -11,6 +11,9 @@ I build AI products that run in production, and I operate them every day:
 
 Each was built and run by one engineer.
 
+**🌐 Live products I built at BlueRose Technologies:**
+[**jindeshna.deshna.org**](https://jindeshna.deshna.org) (JinDeshna Digital Library) · [**roomniva.com**](https://roomniva.com) (RoomNiva) · Portfolio: [**sushantkumar.tech**](https://sushantkumar.tech)
+
 ---
 
 ## Case studies
