@@ -30,14 +30,18 @@ Company code is private, so each project is documented as a case study: **proble
 These have a completed research write-up and a working demo, which I can show in an interview.
 - **Historical-script OCR (Hale Kannada, Tamil):** 93.5% character accuracy, plus a scholar review app.
 - **Multilingual knowledge assistant** over 2,000+ books and about 5,000 YouTube videos, with voice.
-- **Content collection & management:** automated extraction and de-duplication. One run removed 2,938 duplicate files (37 GB).
+- **Content collection & management:** automated collection, extraction, organization and storage of content from many sources.
 - **JainDirect Vyapar:** an AI business directory with natural-language and voice search.
 - **[claimiq-document-intelligence](https://github.com/Sushant122/claimiq-document-intelligence):** insurance-claim document AI.
 
 ---
 
-## Skills
-`Python` `PyTorch` `LLM applications` `AI agents` `OCR / Document AI` `Speech & video generation` `FastAPI` `SQL` `React` `Docker` `GPU workloads` `SEO & analytics`
+## Tech stack
+
+**LLM & agents:** `Qwen 2.5` `Gemma` `Ollama` `LangChain` `LangGraph` `MCP` `Hybrid RAG (dense + BM25 + RRF)`
+**OCR & vision:** `OpenCV` `YOLOv8` `InsightFace` `PaddleOCR` `Tesseract`
+**Generative media:** `Whisper` `GFPGAN` `FFmpeg`
+**Backend & infra:** `Python` `FastAPI` `PostgreSQL` `Supabase` `Next.js` `React` `Docker` `Nginx` `CUDA / RTX 4090` `S3 + CDN`
 
 ---
 
