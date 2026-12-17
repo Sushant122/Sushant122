@@ -46,4 +46,4 @@ These have a completed research write-up and a working demo, which I can show in
 ---
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/sushant-kumar-2062b61a1/) · sushantmuz2001@gmail.com
+[Portfolio](https://sushantkumar.tech) · [LinkedIn](https://www.linkedin.com/in/sushant-kumar-2062b61a1/) · sushantmuz2001@gmail.com
