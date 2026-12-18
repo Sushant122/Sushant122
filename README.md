@@ -20,8 +20,15 @@ Work details are in my portfolio: [**sushantkumar.tech**](https://sushantkumar.t
 
 ## Skills
 
-**AI:** `LLMs` `RAG` `AI agents` `LangChain` `LangGraph` `OCR` `Computer vision` `Speech`
-**Backend & infra:** `Python` `FastAPI` `PostgreSQL` `Next.js` `React` `Docker` `Nginx` `CUDA`
+**LLM & agents:** `Qwen 2.5` `Gemma` `Ollama` `llama.cpp (llama-cpp-python, GGUF)` `LangChain` `LangGraph` `MCP` `Hybrid RAG (dense + BM25 + RRF)`  
+**ML & embeddings:** `PyTorch` `Transformers` `Sentence-Transformers` `NVIDIA Nemotron-3-Embed-1B` `NumPy`  
+**OCR & vision:** `OpenCV` `YOLOv8` `InsightFace` `PaddleOCR` `Tesseract`  
+**Speech & generative media:** `Whisper` `faster-whisper (STT)` `Rhubarb Lip Sync` `GFPGAN` `FFmpeg` `Pillow`  
+**Backend & APIs:** `Python` `FastAPI` `Uvicorn` `Pydantic` `SQLAlchemy` `httpx` `Jinja2` `PyJWT` `bcrypt` `cryptography` `pytest`  
+**Data & documents:** `BeautifulSoup` `ddgs` `ReportLab` `python-docx` `pypdf`  
+**Databases:** `PostgreSQL 16` `MySQL 8` `SQLite` `Supabase` `psycopg2` `PyMySQL`  
+**Frontend:** `React` `Next.js` `Vite` `React Router` `Recharts` `Lucide React` `React Markdown` `marked.js` `DOMPurify` `HTML / CSS / JavaScript`  
+**DevOps & infra:** `Docker` `docker-compose` `Nginx` `Apache` `Ubuntu` `systemd` `Bash` `Git` `Bitbucket` `ngrok` `zstd` `CUDA / RTX 4090` `S3 + CDN`  
 
 ## Contact
 
