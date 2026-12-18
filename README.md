@@ -7,7 +7,7 @@ I build AI products that run in production, end to end, and I keep them running 
 ## What I work on
 
 - **Document AI:** turning large collections of scanned books into searchable, translated digital books with audio
-- **AI assistants:** a multilingual voice chatbot that answers questions from the transcripts of about 50,000 YouTube videos across 500 channels
+- **AI assistants:** a multilingual RAG voice chatbot that answers questions from 2,500+ books (5 million chunks) and about 50,000 YouTube videos across 500+ channels
 - **Generative video:** automated production of reels and longer videos on in-house GPU servers
 - **AI agents:** multi-step workflows that research, create and publish content, with a human approval step
 - **Full-stack web products:** search-driven platforms built for performance and Google visibility
@@ -24,7 +24,7 @@ Work details are in my portfolio: [**sushantkumar.tech**](https://sushantkumar.t
 **ML & embeddings:** `PyTorch` `Transformers` `Sentence-Transformers` `NVIDIA Nemotron-3-Embed-1B` `NumPy`  
 **OCR & vision:** `OpenCV` `YOLOv8` `InsightFace` `PaddleOCR` `Tesseract`  
 **Speech & generative media:** `Whisper` `faster-whisper (STT)` `Rhubarb Lip Sync` `GFPGAN` `FFmpeg` `Pillow`  
-**Backend & APIs:** `Python` `FastAPI` `Uvicorn` `Pydantic` `SQLAlchemy` `httpx` `Jinja2` `PyJWT` `bcrypt` `cryptography` `pytest`  
+**Backend & APIs:** `Python` `FastAPI` `Uvicorn` `Pydantic` `SQLAlchemy` `httpx` `Requests` `python-dotenv` `Jinja2` `PyJWT` `bcrypt` `cryptography` `pytest`  
 **Data & documents:** `BeautifulSoup` `ddgs` `ReportLab` `python-docx` `pypdf`  
 **Databases:** `PostgreSQL 16` `MySQL 8` `SQLite` `Supabase` `psycopg2` `PyMySQL`  
 **Frontend:** `React` `Next.js` `Vite` `React Router` `Recharts` `Lucide React` `React Markdown` `marked.js` `DOMPurify` `HTML / CSS / JavaScript`  
