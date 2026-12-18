@@ -2,6 +2,8 @@
 
 **AI/ML Engineer · Bengaluru, India**
 
+![Profile views](https://komarev.com/ghpvc/?username=Sushant122&label=Profile%20views&color=0e75b6&style=flat)
+
 I build AI products that run in production, end to end, and I keep them running every day.
 
 ## What I work on
