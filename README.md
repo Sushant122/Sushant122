@@ -1,6 +1,6 @@
 # Hi, I'm Sushant Kumar
 
-**AI/ML Engineer · Bengaluru, India**
+**AI Engineer · AI/ML Engineer · Bengaluru, India**
 
 ![Profile views](https://komarev.com/ghpvc/?username=Sushant122&label=Profile%20views&color=0e75b6&style=flat)
 
@@ -34,4 +34,4 @@ Work details are in my portfolio: [**sushantkumar.tech**](https://sushantkumar.t
 
 ## Contact
 
-[Portfolio](https://sushantkumar.tech) · [LinkedIn](https://www.linkedin.com/in/sushantkumar-ai-engineer/) · [Instagram](https://www.instagram.com/sushant_.kr) · sushantmuz2001@gmail.com
+[Portfolio](https://sushantkumar.tech) · [About me](https://sushantkumar.tech/about/) · [LinkedIn](https://www.linkedin.com/in/sushantkumar-ai-engineer/) · [Instagram](https://www.instagram.com/sushant_.kr) · sushantmuz2001@gmail.com
