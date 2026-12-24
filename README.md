@@ -34,4 +34,4 @@ Work details are in my portfolio: [**sushantkumar.tech**](https://sushantkumar.t
 
 ## Contact
 
-[Portfolio](https://sushantkumar.tech) · [LinkedIn](https://www.linkedin.com/in/sushant-kumar-2062b61a1/) · sushantmuz2001@gmail.com
+[Portfolio](https://sushantkumar.tech) · [LinkedIn](https://www.linkedin.com/in/sushantkumar-ai-engineer/) · sushantmuz2001@gmail.com
