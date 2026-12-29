@@ -11,6 +11,7 @@ I build AI products that run in production, end to end, and I keep them running 
 - **Document AI:** turning large collections of scanned books into searchable, translated digital books with audio
 - **AI assistants:** a multilingual RAG voice chatbot that answers questions from 2,500+ books (5 million chunks) and about 50,000 YouTube videos across 500+ channels
 - **Generative video:** automated production of reels and longer videos on in-house GPU servers
+- **AI learning:** automatic e-learning that turns a syllabus or book into narrated lesson videos, quizzes and doubt clearing in the learner's own language
 - **AI agents:** multi-step workflows that research, create and publish content, with a human approval step
 - **Full-stack web products:** search-driven platforms built for performance and Google visibility
 
