@@ -15,14 +15,6 @@ I build AI products that run in production, end to end, and I keep them running 
 - **AI agents:** multi-step workflows that research, create and publish content, with a human approval step
 - **Full-stack web products:** search-driven platforms built for performance and Google visibility
 
-## Latest: RoomNiva
-
-Built [**RoomNiva**](https://roomniva.com) end to end: a PG, hostel and co-living directory with database, search, location-based "Near Me", owner dashboard, SEO and analytics. 7,000+ listings · 98 cities · 0 → 723K Google impressions.
-
-<a href="assets/RoomNiva-Catalog.pdf"><img src="assets/roomniva-catalog-1.jpg" width="49%" alt="RoomNiva catalog page 1"></a> <a href="assets/RoomNiva-Catalog.pdf"><img src="assets/roomniva-catalog-2.jpg" width="49%" alt="RoomNiva catalog page 2"></a>
-
-📄 [Product catalog (PDF)](assets/RoomNiva-Catalog.pdf)
-
 ## Live websites I have worked on
 
 🌐 [**jindeshna.deshna.org**](https://jindeshna.deshna.org) · 🌐 [**roomniva.com**](https://roomniva.com)
